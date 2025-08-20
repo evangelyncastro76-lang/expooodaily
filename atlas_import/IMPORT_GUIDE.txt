@@ -1,0 +1,21 @@
+GUÍA DE IMPORTACIÓN PARA MONGODB ATLAS
+==================================================
+
+COLECCIONES A IMPORTAR:
+- goals: 45 documentos
+- support_tickets: 2 documentos
+- users: 57 documentos
+- ai_strategies: 35 documentos
+- checkpoints: 276 documentos
+- progress_entries: 6 documentos
+
+ARCHIVOS GENERADOS:
+- {collection}.json = Formato para importar en Atlas
+- {collection}.csv = Formato legible para humanos
+
+PASOS PARA IMPORTAR EN ATLAS:
+1. Crear base de datos: dailypath
+2. Para cada colección:
+   - Crear colección con su nombre
+   - Import Data > JSON
+   - Subir archivo .json correspondiente
